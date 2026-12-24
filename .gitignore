@@ -1,0 +1,21 @@
+# SpecBrain local cache & machine-private overrides (never commit)
+.specbrain-cache/
+specbrain.local.json
+
+# Dependencies & runtime artifacts
+node_modules/
+*.log
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.orig
+*.swp
+*~
+
+# Environment secrets
+.env
+.env.*
+!.env.example
